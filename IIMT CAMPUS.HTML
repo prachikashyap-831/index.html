@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IIMT Campus - Institute of IT & Management</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0b2545;
+    --gold:#d4a017;
+  }
+  body{ font-family:'Segoe UI', Arial, sans-serif; }
+  .navbar-brand{ font-weight:700; letter-spacing:1px; }
+  .hero{
+    background:linear-gradient(135deg, var(--navy) 0%, #133e7c 100%);
+    color:#fff;
+    padding:100px 0 80px;
+  }
+  .hero h1{ font-weight:800; }
+  .hero .tagline{ color:var(--gold); font-weight:600; }
+  .btn-gold{ background:var(--gold); color:#fff; border:none; }
+  .btn-gold:hover{ background:#b8870f; color:#fff; }
+  section{ padding:70px 0; }
+  .section-title{ font-weight:700; color:var(--navy); margin-bottom:10px; }
+  .section-title:after{
+    content:""; display:block; width:60px; height:4px; background:var(--gold); margin-top:10px;
+  }
+  .bg-light-soft{ background:#f7f9fc; }
+  .card-custom{
+    border:none; border-radius:12px; box-shadow:0 4px 18px rgba(0,0,0,.08); transition:.3s;
+    height:100%;
+  }
+  .card-custom:hover{ transform:translateY(-6px); box-shadow:0 10px 24px rgba(0,0,0,.12); }
+  .icon-circle{
+    width:60px; height:60px; border-radius:50%; background:var(--navy); color:#fff;
+    display:flex; align-items:center; justify-content:center; font-size:24px; margin-bottom:15px;
+  }
+  footer{ background:var(--navy); color:#cfd8e3; padding:40px 0; }
+  footer a{ color:#fff; text-decoration:none; }
+  .navbar{ box-shadow:0 2px 10px rgba(0,0,0,.08); }
+  .director-card{
+    background:var(--navy); color:#fff; border-radius:16px; padding:50px;
+  }
+  .why-list i{ color:var(--gold); margin-right:10px; }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home"><i class="fa-solid fa-graduation-cap" style="color:var(--gold)"></i> IIMT CAMPUS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav gap-3">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#vision">Vision & Mission</a></li>
+        <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="#why">Why Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#placement">Placement</a></li>
+        <li class="nav-item"><a class="nav-link" href="#director">Director</a></li>
+        <li class="nav-item"><a class="btn btn-gold px-3" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HOME / HERO -->
+<section id="home" class="hero text-center">
+  <div class="container">
+    <h1 class="display-4">Welcome to IIMT Campus</h1>
+    <p class="lead">Institute of IT & Management</p>
+    <p class="tagline fs-4">Learn Today | Lead Tomorrow</p>
+    <p class="mx-auto" style="max-width:700px;">
+      Empowering students with quality education, practical skills, and career-focused learning.
+      IIMT Campus provides professional education, technical training, and skill development programs
+      with a focus on practical learning and career growth.
+    </p>
+    <a href="#courses" class="btn btn-gold btn-lg mt-3 px-4">Explore Courses</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <h2 class="section-title">About Us</h2>
+    <div class="row align-items-center mt-4">
+      <div class="col-lg-8">
+        <p class="fs-5">
+          IIMT Campus is dedicated to creating skilled professionals through quality education, experienced
+          guidance, and modern learning methods. Our aim is to provide students with knowledge, confidence,
+          and practical skills required for today's competitive world.
+        </p>
+        <ul class="list-unstyled mt-4">
+          <li class="mb-2"><i class="fa-solid fa-location-dot" style="color:var(--gold)"></i> Mahadeva Road, Siwan, Bihar</li>
+          <li><i class="fa-solid fa-phone" style="color:var(--gold)"></i> 9934438940</li>
+        </ul>
+      </div>
+      <div class="col-lg-4 text-center mt-4 mt-lg-0">
+        <i class="fa-solid fa-building-columns" style="font-size:160px;color:var(--navy)"></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION & MISSION -->
+<section id="vision" class="bg-light-soft">
+  <div class="container">
+    <h2 class="section-title">Vision & Mission</h2>
+    <div class="row mt-4 g-4">
+      <div class="col-md-6">
+        <div class="card-custom p-4">
+          <div class="icon-circle"><i class="fa-solid fa-eye"></i></div>
+          <h4>Vision</h4>
+          <p>To become a centre of excellence in education by developing skilled, confident, and responsible professionals.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card-custom p-4">
+          <div class="icon-circle"><i class="fa-solid fa-bullseye"></i></div>
+          <h4>Mission</h4>
+          <ul class="mb-0">
+            <li>Provide quality and affordable education</li>
+            <li>Develop technical and professional skills</li>
+            <li>Encourage innovation and practical learning</li>
+            <li>Prepare students for successful careers</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section id="courses">
+  <div class="container">
+    <h2 class="section-title">Courses</h2>
+    <div class="row mt-4 g-4">
+      <div class="col-md-6">
+        <div class="card-custom p-4">
+          <div class="icon-circle"><i class="fa-solid fa-laptop-code"></i></div>
+          <h4>Computer Applications</h4>
+          <ul>
+            <li>BCA</li>
+            <li>MCA</li>
+            <li>Programming Languages Training</li>
+            <li>Web Development</li>
+            <li>Data Analytics</li>
+            <li>IT Skill Development</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card-custom p-4">
+          <div class="icon-circle"><i class="fa-solid fa-briefcase"></i></div>
+          <h4>Professional Training</h4>
+          <ul>
+            <li>Career-oriented certification programs</li>
+            <li>Industry-based training programs</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section id="why" class="bg-light-soft">
+  <div class="container">
+    <h2 class="section-title">Why Choose IIMT Campus</h2>
+    <div class="row mt-4 g-4 why-list">
+      <div class="col-md-4">
+        <div class="card-custom p-4"><i class="fa-solid fa-chalkboard-user fa-2x"></i><h5 class="mt-3">Experienced Faculty</h5></div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-custom p-4"><i class="fa-solid fa-hands-helping fa-2x"></i><h5 class="mt-3">Practical Learning Approach</h5></div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-custom p-4"><i class="fa-solid fa-computer fa-2x"></i><h5 class="mt-3">Modern Computer Lab</h5></div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-custom p-4"><i class="fa-solid fa-compass fa-2x"></i><h5 class="mt-3">Career Guidance</h5></div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-custom p-4"><i class="fa-solid fa-industry fa-2x"></i><h5 class="mt-3">Industry-oriented Training</h5></div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-custom p-4"><i class="fa-solid fa-people-group fa-2x"></i><h5 class="mt-3">Student Friendly Environment</h5></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAINING & PLACEMENT -->
+<section id="placement">
+  <div class="container text-center">
+    <h2 class="section-title d-inline-block">Training & Placement</h2>
+    <p class="fs-5 mx-auto mt-3" style="max-width:750px;">
+      IIMT Campus focuses on improving technical knowledge, communication skills, and professional
+      abilities to help students achieve career success.
+    </p>
+  </div>
+</section>
+
+<!-- DIRECTOR'S MESSAGE -->
+<section id="director" class="bg-light-soft">
+  <div class="container">
+    <h2 class="section-title">Director's Message</h2>
+    <div class="director-card mt-4 text-center">
+      <i class="fa-solid fa-quote-left fa-2x mb-3" style="color:var(--gold)"></i>
+      <p class="fs-5 fst-italic">
+        "Education is not only about earning a degree; it is about developing knowledge, skills, and
+        confidence to build a successful future."
+      </p>
+      <h5 class="mt-4 mb-0">Director</h5>
+      <p>IIMT Campus</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="row mt-4 g-4">
+      <div class="col-lg-6">
+        <div class="card-custom p-4">
+          <h5>IIMT Campus</h5>
+          <p>Institute of IT & Management</p>
+          <p><i class="fa-solid fa-location-dot" style="color:var(--gold)"></i> Mahadeva Road, Siwan, Bihar</p>
+          <p><i class="fa-solid fa-phone" style="color:var(--gold)"></i> 9934438940</p>
+          <p><i class="fa-solid fa-globe" style="color:var(--gold)"></i> www.iimtcampus.com</p>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="card-custom p-4">
+          <h5>Send a Message</h5>
+          <form>
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Your Name">
+            </div>
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Your Mobile Number">
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control" rows="3" placeholder="Your Message"></textarea>
+            </div>
+            <button type="button" class="btn btn-gold w-100">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center">
+  <div class="container">
+    <h5 class="text-white">IIMT Campus</h5>
+    <p>Institute of IT & Management | Mahadeva Road, Siwan, Bihar</p>
+    <p>Mobile: 9934438940 | <a href="https://www.iimtcampus.com">www.iimtcampus.com</a></p>
+    <p class="mb-0">&copy; 2026 IIMT Campus. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
